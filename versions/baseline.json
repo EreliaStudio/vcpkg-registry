@@ -1,3 +1,8 @@
 {
-  "default": {}
+  "default": {
+    "erelia-sparkle": {
+      "baseline": "0.1.6-gb2b88b3192fa",
+      "port-version": 0
+    }
+  }
 }
